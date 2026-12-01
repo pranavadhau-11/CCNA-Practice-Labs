@@ -1,0 +1,91 @@
+pune(config)#do show running conf
+show running conf
+             ^
+% Invalid input detected at '^' marker.
+	
+pune(config)#do show running-conf
+Building configuration...
+
+Current configuration : 819 bytes
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname pune
+!
+!
+!
+!
+!
+ip dhcp pool p1
+ network 10.0.0.0 255.224.0.0
+ default-router 10.0.0.1
+!
+!
+!
+ip cef
+no ipv6 cef
+!
+!
+!
+!
+license udi pid CISCO2811/K9 sn FTX10173B4K-
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface FastEthernet0/0
+ ip address 10.0.0.1 255.224.0.0
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1
+ ip address 10.32.0.1 255.224.0.0
+ duplex auto
+ speed auto
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+ip classless
+ip route 10.64.0.0 255.224.0.0 10.32.0.2 
+ip route 10.96.0.0 255.224.0.0 10.32.0.2 
+ip route 10.128.0.0 255.224.0.0 10.32.0.2 
+!
+ip flow-export version 9
+!
+!
+!
+!
+!
+!
+!
+line con 0
+!
+line aux 0
+!
+line vty 0 4
+ login
+!
+!
+!
+end
