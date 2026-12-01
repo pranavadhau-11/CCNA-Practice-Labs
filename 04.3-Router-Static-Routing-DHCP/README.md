@@ -168,17 +168,21 @@ The following network tests are performed:
 3-Router-Static-Routing-DHCP/
 │
 ├── README.md
+
 │
 ├── Packet-Tracer/
 │   └── Network.pkt
 │
+
 ├── Configuration/
 │   ├── Pune-Router.txt
 │   ├── Mumbai-Router.txt
 │   └── Delhi-Router.txt
 │
+
 ├── Screenshots/
-│   ├── 01-Network-Topology.png
+│
+├── 01-Network-Topology.png
 │   ├── 02-Pune-Router-Configuration.png
 │   ├── 03-Mumbai-Router-Configuration.png
 │   ├── 04-Delhi-Router-Configuration.png
@@ -188,6 +192,7 @@ The following network tests are performed:
 │   ├── 08-Ping-Test-Pune-to-Mumbai.png
 │   └── 09-Ping-Test-Pune-to-Delhi.png
 │
+
 └── Documentation/
     └── IP-Addressing.txt
 
