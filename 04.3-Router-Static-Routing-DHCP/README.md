@@ -163,39 +163,6 @@ The following network tests are performed:
 
 "Pune to Delhi Ping" (Screenshots/09-Ping-Test-Pune-to-Delhi.png)
 
-📂 Project Structure
-
-3-Router-Static-Routing-DHCP/
-│
-├── README.md
-
-│
-├── Packet-Tracer/
-│   └── Network.pkt
-│
-
-├── Configuration/
-│   ├── Pune-Router.txt
-│   ├── Mumbai-Router.txt
-│   └── Delhi-Router.txt
-│
-
-├── Screenshots/
-│
-├── 01-Network-Topology.png
-│   ├── 02-Pune-Router-Configuration.png
-│   ├── 03-Mumbai-Router-Configuration.png
-│   ├── 04-Delhi-Router-Configuration.png
-│   ├── 05-DHCP-Configuration.png
-│   ├── 06-DHCP-IP-Assignment.png
-│   ├── 07-Static-Routing-Table.png
-│   ├── 08-Ping-Test-Pune-to-Mumbai.png
-│   └── 09-Ping-Test-Pune-to-Delhi.png
-│
-
-└── Documentation/
-    └── IP-Addressing.txt
-
 📚 Skills Demonstrated
 
 - Cisco Router Configuration
