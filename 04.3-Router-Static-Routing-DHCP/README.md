@@ -23,14 +23,19 @@ Static Routing is configured to establish communication between different LAN ne
 The network consists of:
 
 Location| Devices
+
 Pune| 1 Router, 1 Switch, 3 PCs
+
 Mumbai| 1 Router, 1 Switch, 3 Laptops
+
 Delhi| 1 Router, 1 Switch, 3 PCs
 
 Total Network Devices:
 
 - 3 Routers
+  
 - 3 Switches
+  
 - 9 End Devices
 
 Network Topology Diagram
@@ -42,21 +47,33 @@ Network Topology Diagram
 Subnet Mask: "255.224.0.0"
 
 Network| Network Address| Subnet Mask
+
 Pune LAN| 10.0.0.0/11| 255.224.0.0
+
 Pune-Mumbai WAN| 10.32.0.0/11| 255.224.0.0
+
 Mumbai LAN| 10.64.0.0/11| 255.224.0.0
+
 Mumbai-Delhi WAN| 10.96.0.0/11| 255.224.0.0
+
 Delhi LAN| 10.128.0.0/11| 255.224.0.0
 
 🔌 Router Interface IP Addressing
 
 Router| Interface| IP Address
+
 Pune| Fa0/0| 10.0.0.1
+
 Pune| Fa0/1| 10.32.0.1
+
 Mumbai| Fa0/1| 10.32.0.2
+
 Mumbai| Fa1/0| 10.96.0.1
+
 Mumbai| Fa0/0| 10.64.0.1
+
 Delhi| Fa0/1| 10.96.0.2
+
 Delhi| Fa0/0| 10.128.0.1
 
 ⚙️ Technologies Used
