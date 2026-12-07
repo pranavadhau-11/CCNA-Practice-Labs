@@ -60,7 +60,7 @@ Each practical lab may include:
 - Screenshots – Network topology and configuration
 - Verification – Ping and command outputs
 
-Skills Developed
+Skills  Developed
 
 - Network Configuration
 - IPv4 Addressing & Subnetting
