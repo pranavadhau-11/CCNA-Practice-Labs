@@ -11,28 +11,43 @@ Network Topology
 The project includes:
 
 - 3 Cisco 2811 Routers
+- 
 - 3 Cisco 2960 Switches
+- 
 - 9 End Devices (PCs)
+- 
 - EIGRP Dynamic Routing Protocol
+- 
 - 3 LAN Networks
+- 
 - 2 Router-to-Router Networks
 
 IP Addressing Scheme
 
 Network| Network ID| Default Gateway
+
 LAN 1| 10.0.0.0/8| 10.0.0.1
+
 LAN 2| 192.168.0.0/24| 192.168.0.1
+
 LAN 3| 172.16.0.0/16| 172.16.0.1
+
 Router Link 1| 180.180.0.0/24| N/A
+
 Router Link 2| 140.140.0.0/24| N/A
 
 Technologies Used
 
 - Cisco Packet Tracer
+- 
 - Cisco IOS CLI
+- 
 - EIGRP Dynamic Routing
+- 
 - IPv4 Addressing
+- 
 - LAN Networking
+- 
 - Router and Switch Configuration
 
 EIGRP Configuration
