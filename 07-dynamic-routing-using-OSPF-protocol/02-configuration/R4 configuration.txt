@@ -1,0 +1,86 @@
+R4#show startup-config 
+Using 827 bytes
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname R4
+!
+!
+!
+!
+!
+ip dhcp pool P4
+ network 172.16.64.0 255.255.192.0
+ default-router 172.16.64.1
+!
+!
+!
+ip cef
+no ipv6 cef
+!
+!
+!
+!
+license udi pid CISCO2811/K9 sn FTX1017Q5W2-
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface FastEthernet0/0
+ ip address 172.16.64.1 255.255.192.0
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1
+ ip address 140.140.0.2 255.255.0.0
+ duplex auto
+ speed auto
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+router ospf 4
+ log-adjacency-changes
+ network 172.16.64.0 0.0.63.255 area 200
+ network 140.140.0.0 0.0.255.255 area 200
+!
+ip classless
+!
+ip flow-export version 9
+!
+!
+!
+!
+!
+!
+!
+line con 0
+!
+line aux 0
+!
+line vty 0 4
+ login
+!
+!
+!
+end
